@@ -63,7 +63,7 @@ The boss currently doesn't do anything and will not show up on the screen.
 ## Next Development Task
 Implementing levels and the boss
 
-### ShapeGame
+## ShapeGame
 ![ShapeGame2027](https://github.com/qqqwang99-hue/gamedevportfolio2027/blob/main/images/startscreen.png)
 
 [Link To Source Code](https://github.com/qqqwang99-hue/gamedevportfolio2027/tree/main/src/ShapeGame)
