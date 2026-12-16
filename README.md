@@ -4,9 +4,9 @@
 
 ### ChipmunkGame
 
-![ChipmunkGame2027](https://github.com/qqqwang99-hue/gamedevportfolio2027/blob/main/images/chipmunkGame.png)
+![SewerWizard](https://github.com/qqqwang99-hue/gamedevportfolio2027/blob/main/images/pic.png)
 
-[Link To Source Code](https://github.com/qqqwang99-hue/gamedevportfolio2027/tree/main/src/ChipmunkGame)
+[Link To Source Code](https://github.com/qqqwang99-hue/gamedevportfolio2027/tree/main/src/SewerWizard)
 
 ## Game Overview
 The main goal of the game is to destroy snakes before they move past the bottom of the screen or overlap with you while getting power ups to increase health, missile speed, and turret count.  
