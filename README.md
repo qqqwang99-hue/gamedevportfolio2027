@@ -9,7 +9,7 @@
 [Link To Source Code](https://github.com/qqqwang99-hue/gamedevportfolio2027/tree/main/src/SewerWizard)
 
 ## Game Overview
-The main goal of the game is to destroy snakes before they move past the bottom of the screen or overlap with you while getting power ups to increase health, missile speed, and turret count.  
+The main goal of the game is to defeat enemies through levels that get progressively more difficult along with the speed, firing mechanisms, and number of enemies until we get to the boss fight and defeat him to escape the sewers.
 
 ## How to Run
 Built with Processing.
