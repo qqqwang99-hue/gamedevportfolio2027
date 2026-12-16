@@ -2,11 +2,18 @@
 
 ## Term 1 Projects 
 
-### ChipmunkGame
+### SewerWizard
 
 ![SewerWizard](https://github.com/qqqwang99-hue/gamedevportfolio2027/blob/main/images/pic.png)
 
 [Link To Source Code](https://github.com/qqqwang99-hue/gamedevportfolio2027/tree/main/src/SewerWizard)
+
+### ChipmunkGame
+
+![SewerWizard](https://github.com/qqqwang99-hue/gamedevportfolio2027/blob/main/images/chipmunkGame.png)
+
+[Link To Source Code](https://github.com/qqqwang99-hue/gamedevportfolio2027/tree/main/src/ChipmunkGame)
+
 
 ## Game Overview
 The main goal of the game is to defeat enemies through levels that get progressively more difficult along with the speed, firing mechanisms, and number of enemies until we get to the boss fight and defeat him to escape the sewers.
